@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "skills": {
+    "acestep": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/acestep/SKILL.md",
+      "computedHash": "f14011ed0d3ce462cb4b508eb6a4f12eeaeb537b3f4080e318ac7dd7035370a7"
+    },
+    "blender": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/blender/SKILL.md",
+      "computedHash": "7f4ee7abe538a544db7a2277b87d62ae5948eb88c84540ca45ca45159b985407"
+    },
+    "elevenlabs": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/elevenlabs/SKILL.md",
+      "computedHash": "540f6ae3ad668172ee7dca020910028ab2e6d70f77c44e4274448775fe07f3dc"
+    },
+    "ffmpeg": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ffmpeg/SKILL.md",
+      "computedHash": "ff8e85c81bac9a0bc655b94893f06e60e34c42f3faa98ee60e2cdd51a0215013"
+    },
+    "ideogram4": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ideogram4/SKILL.md",
+      "computedHash": "6b35b8e4d50b249922f1c7b4948627f52ceac2e3522d8c10872cf8590dd8851e"
+    },
+    "ltx2": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ltx2/SKILL.md",
+      "computedHash": "231bf542f4df632999bd8bd5553fa1fb0db9686ee4339178e6c91d18657f3551"
+    },
+    "moviepy": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/moviepy/SKILL.md",
+      "computedHash": "75bd7debc471dfd86da2389c11f8feef5437e00f3b652d603ab14aed3c747bdb"
+    },
+    "parody-short": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/parody-short/SKILL.md",
+      "computedHash": "e614713501108712927b8fde7186588a7e3b4cd59af2987040472f9192fa5aa7"
+    },
+    "playwright-recording": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/playwright-recording/SKILL.md",
+      "computedHash": "c3c91dcf435e40fe7594007e5294a0ea7f60e442262761d8c19ddec98e3b7612"
+    },
+    "qwen-edit": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/qwen-edit/SKILL.md",
+      "computedHash": "e67203739765c40332aff409b2c05cf27e79cc983b02ae73e0443a77b5ae2d28"
+    },
+    "remotion": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/remotion/SKILL.md",
+      "computedHash": "640d273ad0e863ecaebc2fa7a499ccdd0a34a7c3f95b3f1298fc04b43884752b"
+    },
+    "remotion-best-practices": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/remotion-official/SKILL.md",
+      "computedHash": "ba92ffa92cef11ae3e2ab1daf3a0acb9b76340d7aff40d2174509f8da5862154"
+    },
+    "runpod": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/runpod/SKILL.md",
+      "computedHash": "e8341029e7398a503b269d9b434fd814f91324e05cf009209eda064eb657f616"
+    },
+    "synthetic-ui-demo": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/synthetic-ui-demo/SKILL.md",
+      "computedHash": "b733b1b040891be9bce068bd6237a2c2f07526c42f0adf225e7a4a4af0cd3702"
+    },
+    "video-design": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/video-design/SKILL.md",
+      "computedHash": "666b4fee1e52853ad477038d3b8dcf5832cccc38618e7ca872532f59f8679f2d"
+    },
+    "video_toolkit": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": "skills/video-toolkit/SKILL.md",
+      "computedHash": "c020cd1fe216c248aeba447b1e68de89ea0de6f4297cb25d7aa0f75a6584274d"
+    },
+    "youtube-stats": {
+      "source": "digitalsamba/claude-code-video-toolkit",
+      "commit": "463f7be001e51cbb7f28f848cd323541acff8ad8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/youtube-stats/SKILL.md",
+      "computedHash": "3da38a585df3b16d6cb434d4af69325b425441f7bad464160d7e7253d76a752e"
+    }
+  }
+}
