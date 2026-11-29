@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "edge-tts": {
+      "source": "LeoYeAI/openclaw-master-skills",
+      "commit": "930c34b923146c137b86190a97b67d86f5ae454b",
+      "sourceType": "github",
+      "skillPath": "skills/edge-tts/SKILL.md",
+      "computedHash": "23420db5263b91131fe187c1d0fd01d0995af842f072b11e2a78aa7bc6751f45"
+    }
+  }
+}
